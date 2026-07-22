@@ -1,0 +1,4 @@
+Audience_Tier,customers,avg_intent,conv_rate,pct_of_pool
+Hot,1360,81.986,0.134,42.0
+Warm,1635,56.355,0.033,50.4
+Cold,246,31.557,0.0,7.6
